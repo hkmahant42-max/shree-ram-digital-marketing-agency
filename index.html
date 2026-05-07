@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shree Ram Digital Marketing Agency — Editorial Strategy for Modern Brands</title>
+<meta name="description" content="A boutique digital marketing agency crafting brand stories that perform. SEO, social, paid media, content, web design, and identity systems." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,30..100;1,9..144,300..900,30..100&family=Manrope:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --parchment:#F2EADA;
+  --parchment-2:#EADFC8;
+  --cream:#FBF6EA;
+  --ink:#0E2A52;
+  --ink-2:#1A3F70;
+  --ink-soft:#3E5278;
+  --muted:#7A7A88;
+  --line:#D6C8B0;
+  --line-soft:#E2D6BE;
+  --saffron:#E25A2C;
+  --saffron-deep:#B8401A;
+  --saffron-soft:#F5C9B4;
+  --royal:#1554A8;
+  --royal-deep:#0E3D7C;
+  --gold:#C8983D;
+
+  --serif:'Fraunces','Cormorant Garamond',Georgia,serif;
+  --sans:'Manrope',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+
+  --max:1320px;
+  --gutter:clamp(1.25rem,4vw,3rem);
+
+  --t:cubic-bezier(.2,.7,.2,1);
+}
+
+/* ============ RESET ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);
+  font-weight:400;
+  color:var(--ink);
+  background:var(--parchment);
+  line-height:1.55;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  background-image:
+    radial-gradient(900px 600px at 90% -10%,rgba(226,90,44,.10),transparent 60%),
+    radial-gradient(900px 700px at -10% 110%,rgba(21,84,168,.09),transparent 60%);
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+
+/* paper grain overlay */
+body::before{
+  content:'';
+  position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.55;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .1 0 0 0 0 .08 0 0 0 0 .06 0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  mix-blend-mode:multiply;
+}
+
+/* ============ TYPE ============ */
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.02em;color:var(--ink)}
+h1{font-size:clamp(2.6rem,7.5vw,6.75rem);font-variation-settings:"opsz" 144,"SOFT" 50}
+h2{font-size:clamp(2rem,4.5vw,3.6rem);font-variation-settings:"opsz" 144,"SOFT" 40}
+h3{font-size:clamp(1.4rem,2vw,1.85rem);font-variation-settings:"opsz" 96,"SOFT" 30}
+.eyebrow{
+  font-family:var(--sans);font-weight:600;font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--saffron-deep);
+  display:inline-flex;align-items:center;gap:.7rem;
+}
+.eyebrow::before{
+  content:"";width:24px;height:1px;background:currentColor;opacity:.6;
+}
+.lead{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--ink-soft);max-width:62ch;line-height:1.65}
+.italic{font-style:italic;font-variation-settings:"opsz" 144,"SOFT" 90}
+
+/* ============ LAYOUT HELPERS ============ */
+.container{max-width:var(--max);margin:0 auto;padding:0 var(--gutter);position:relative;z-index:2}
+section{padding:clamp(4.5rem,9vw,8.5rem) 0;position:relative;z-index:2}
+.section-head{display:grid;grid-template-columns:auto 1fr;gap:clamp(1.5rem,3vw,3rem);align-items:end;margin-bottom:clamp(2.5rem,5vw,4.5rem)}
+.section-head .num{
+  font-family:var(--serif);font-style:italic;font-size:clamp(2.5rem,5vw,4rem);
+  color:var(--saffron);font-variation-settings:"opsz" 144,"SOFT" 100;line-height:.9;
+  border-right:1px solid var(--line);padding-right:clamp(1.25rem,3vw,2.5rem);
+}
+.section-head .head-body .eyebrow{margin-bottom:.9rem}
+@media(max-width:640px){
+  .section-head{grid-template-columns:1fr;gap:1rem}
+  .section-head .num{border-right:none;border-bottom:1px solid var(--line);padding:0 0 1rem;display:inline-block;width:fit-content}
+}
+
+/* ============ TOP MARQUEE ============ */
+.topbar{
+  position:relative;z-index:5;background:var(--ink);color:var(--cream);
+  font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;
+  overflow:hidden;border-bottom:1px solid var(--ink-2);
+}
+.topbar-track{display:flex;gap:3rem;padding:.65rem 0;white-space:nowrap;animation:scroll 38s linear infinite}
+.topbar-track span{display:inline-flex;align-items:center;gap:1.5rem}
+.topbar-track span::after{content:"✦";color:var(--saffron);font-size:.8rem}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ============ NAV ============ */
+header.nav{
+  position:sticky;top:0;z-index:50;background:rgba(242,234,218,.78);
+  backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid transparent;transition:border-color .4s var(--t),padding .4s var(--t);
+}
+header.nav.scrolled{border-bottom-color:var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0;gap:2rem;transition:padding .4s var(--t)}
+header.nav.scrolled .nav-inner{padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.75rem;font-family:var(--serif);font-size:1.1rem;letter-spacing:-.01em;font-weight:500}
+.brand-mark{
+  width:48px;height:48px;flex-shrink:0;display:block;
+  filter:drop-shadow(0 6px 14px rgba(14,42,82,.32));
+  transition:transform .4s var(--t);
+}
+.brand-mark svg{width:100%;height:100%;display:block;border-radius:9px}
+.brand:hover .brand-mark{transform:rotate(-3deg) scale(1.04)}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-text small{font-family:var(--sans);font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin-top:.28rem;font-weight:600}
+
+.nav-links{display:flex;gap:2.2rem;align-items:center}
+.nav-links a{
+  font-size:.88rem;font-weight:500;color:var(--ink-soft);position:relative;padding:.4rem 0;
+  transition:color .25s var(--t);
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--saffron);
+  transition:width .35s var(--t);
+}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{width:100%}
+
+.nav-cta{
+  display:inline-flex;align-items:center;gap:.55rem;background:var(--ink);color:var(--cream);
+  padding:.75rem 1.2rem;border-radius:999px;font-size:.83rem;font-weight:600;letter-spacing:.02em;
+  transition:transform .3s var(--t),background .3s var(--t);
+}
+.nav-cta:hover{background:var(--saffron-deep);transform:translateY(-1px)}
+.nav-cta svg{width:14px;height:14px;transition:transform .3s var(--t)}
+.nav-cta:hover svg{transform:translate(2px,-2px)}
+
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:999px;background:transparent;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative;transition:transform .3s var(--t),background .3s var(--t)}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink);transition:transform .3s var(--t),top .3s var(--t)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger.open span{background:transparent}
+.burger.open span::before{top:0;transform:rotate(45deg)}
+.burger.open span::after{top:0;transform:rotate(-45deg)}
+
+@media(max-width:980px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:inline-flex}
+}
+
+/* mobile menu */
+.mobile-menu{
+  position:fixed;inset:0;background:var(--parchment);z-index:40;
+  padding:6.5rem var(--gutter) 3rem;display:flex;flex-direction:column;gap:1.25rem;
+  transform:translateY(-100%);transition:transform .55s var(--t);overflow-y:auto;
+}
+.mobile-menu.open{transform:translateY(0)}
+.mobile-menu a{font-family:var(--serif);font-size:clamp(2rem,7vw,3rem);color:var(--ink);border-bottom:1px solid var(--line);padding:1rem 0;display:flex;justify-content:space-between;align-items:center}
+.mobile-menu a span{font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;color:var(--saffron-deep);text-transform:uppercase;font-weight:600}
+.mobile-menu .nav-cta{display:inline-flex;width:fit-content;margin-top:1rem}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex;align-items:center;gap:.7rem;padding:1rem 1.6rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;letter-spacing:.01em;transition:all .35s var(--t);
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--ink);color:var(--cream)}
+.btn-primary:hover{background:var(--saffron-deep);transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(184,64,26,.55)}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream)}
+.btn svg{width:16px;height:16px;transition:transform .3s var(--t)}
+.btn:hover svg{transform:translate(3px,-3px)}
+
+/* ============ HERO ============ */
+.hero{padding:clamp(3rem,7vw,6.5rem) 0 clamp(4rem,8vw,7rem);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:end}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+
+.hero-tag{display:inline-flex;align-items:center;gap:.7rem;margin-bottom:2rem}
+.hero-tag .dot{width:7px;height:7px;border-radius:50%;background:var(--saffron);box-shadow:0 0 0 4px rgba(226,90,44,.18);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(226,90,44,.18)}50%{box-shadow:0 0 0 8px rgba(226,90,44,.05)}}
+.hero-tag span{font-size:.78rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
+
+.hero h1{margin-bottom:1.75rem}
+.hero h1 .word{display:inline-block;opacity:0;transform:translateY(40px);animation:rise .9s var(--t) forwards}
+.hero h1 .word:nth-child(1){animation-delay:.05s}
+.hero h1 .word:nth-child(2){animation-delay:.15s}
+.hero h1 .word:nth-child(3){animation-delay:.25s}
+.hero h1 .word:nth-child(4){animation-delay:.35s}
+.hero h1 .word:nth-child(5){animation-delay:.45s}
+.hero h1 .word:nth-child(6){animation-delay:.55s}
+@keyframes rise{to{opacity:1;transform:translateY(0)}}
+
+.hero h1 .accent{
+  font-style:italic;color:var(--saffron-deep);
+  font-variation-settings:"opsz" 144,"SOFT" 100;
+  position:relative;padding:0 .1em;
+}
+.hero h1 .accent::after{
+  content:"";position:absolute;left:0;right:0;bottom:.1em;height:.32em;
+  background:var(--saffron-soft);z-index:-1;border-radius:2px;transform:skewX(-8deg);
+}
+
+.hero-meta{display:flex;flex-direction:column;gap:2rem}
+.hero-meta .lead{margin-bottom:.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:.5rem}
+
+.hero-strip{
+  margin-top:clamp(3rem,6vw,5rem);padding:1.6rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;align-items:center;
+}
+.hero-strip .stat{display:flex;flex-direction:column;gap:.3rem}
+.hero-strip .stat .n{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.4rem);color:var(--ink);font-variation-settings:"opsz" 144}
+.hero-strip .stat .l{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+@media(max-width:780px){.hero-strip{grid-template-columns:repeat(2,1fr);gap:1.5rem}}
+
+/* hero ornament */
+.hero-ornament{
+  position:absolute;right:calc(var(--gutter) * -.4);top:8%;
+  width:min(38vw,420px);aspect-ratio:1;pointer-events:none;opacity:.85;
+  animation:spin 80s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){.hero-ornament{display:none}}
+
+.scroll-cue{
+  position:absolute;left:var(--gutter);bottom:-1.5rem;display:flex;align-items:center;gap:.75rem;
+  font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);font-weight:600;
+}
+.scroll-cue .line{width:60px;height:1px;background:var(--ink);position:relative;overflow:hidden}
+.scroll-cue .line::after{content:"";position:absolute;inset:0;background:var(--saffron);transform:translateX(-100%);animation:slide 2.6s ease-in-out infinite}
+@keyframes slide{0%{transform:translateX(-100%)}50%{transform:translateX(0)}100%{transform:translateX(100%)}}
+
+/* ============ MARQUEE ============ */
+.marquee{
+  background:var(--ink);color:var(--cream);overflow:hidden;border-block:1px solid var(--ink-2);
+  padding:1.6rem 0;
+}
+.marquee-track{display:flex;gap:3.5rem;white-space:nowrap;animation:scroll 35s linear infinite;will-change:transform}
+.marquee-track span{
+  font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2.2rem);font-style:italic;
+  font-variation-settings:"opsz" 144,"SOFT" 80;display:inline-flex;align-items:center;gap:3.5rem;
+}
+.marquee-track span::after{
+  content:"";width:10px;height:10px;border-radius:50%;background:var(--saffron);flex-shrink:0;
+}
+
+/* ============ ABOUT ============ */
+.about{background:var(--cream);position:relative}
+.about::before,.about::after{
+  content:"";position:absolute;left:0;right:0;height:1px;background:var(--line)
+}
+.about::before{top:0}.about::after{bottom:0}
+.about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+@media(max-width:880px){.about-grid{grid-template-columns:1fr;gap:3rem}}
+
+.about-visual{position:relative;aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:linear-gradient(160deg,#1a1410,#2a1a10 60%,#52281a)}
+.about-visual::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 30% 20%,rgba(226,90,44,.55),transparent 50%),
+    radial-gradient(circle at 80% 90%,rgba(200,152,61,.4),transparent 55%);
+}
+.about-visual::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .12 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.about-visual .v-num{
+  position:absolute;left:1.5rem;top:1.5rem;font-family:var(--serif);font-style:italic;color:rgba(251,246,234,.85);
+  font-size:clamp(3rem,7vw,5rem);font-variation-settings:"opsz" 144,"SOFT" 100;line-height:1;mix-blend-mode:screen
+}
+.about-visual .v-quote{
+  position:absolute;left:1.75rem;right:1.75rem;bottom:1.75rem;color:var(--cream);
+  font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,1.8vw,1.4rem);line-height:1.4;
+  font-variation-settings:"opsz" 144,"SOFT" 80;
+}
+.about-visual .v-quote::before{content:"“";font-size:3rem;line-height:0;display:block;color:var(--saffron-soft);margin-bottom:1rem}
+.about-visual .v-mandala{
+  position:absolute;right:-50px;bottom:-50px;width:240px;opacity:.18;animation:spin 100s linear infinite
+}
+
+.about-body p{margin-bottom:1.4rem;color:var(--ink-soft);font-size:1.02rem;line-height:1.75}
+.about-body p strong{color:var(--ink);font-weight:600}
+.about-body .lead{font-family:var(--serif);font-size:clamp(1.4rem,2.2vw,1.8rem);line-height:1.35;color:var(--ink);margin-bottom:2rem;font-weight:300;font-variation-settings:"opsz" 144,"SOFT" 50}
+.about-body .lead .italic{color:var(--saffron-deep)}
+
+.signature{display:flex;align-items:center;gap:1rem;margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--line)}
+.sig-name{font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--ink);font-variation-settings:"opsz" 144,"SOFT" 100}
+.sig-role{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:.2rem}
+
+/* ============ SERVICES ============ */
+.services{position:relative}
+.services-grid{
+  display:grid;grid-template-columns:repeat(12,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:6px;overflow:hidden;
+}
+.s-card{
+  background:var(--parchment);padding:clamp(1.75rem,2.5vw,2.4rem);
+  display:flex;flex-direction:column;gap:1rem;position:relative;overflow:hidden;
+  transition:background .4s var(--t);
+}
+.s-card:hover{background:var(--cream)}
+.s-card.span-6{grid-column:span 6}
+.s-card.span-4{grid-column:span 4}
+.s-card.span-8{grid-column:span 8}
+@media(max-width:900px){
+  .s-card.span-6,.s-card.span-4,.s-card.span-8{grid-column:span 12}
+}
+.s-num{
+  font-family:var(--serif);font-style:italic;color:var(--saffron);font-size:1.1rem;
+  font-variation-settings:"opsz" 96,"SOFT" 80;letter-spacing:.05em;
+}
+.s-card h3{margin-top:.4rem;letter-spacing:-.015em;transition:transform .5s var(--t)}
+.s-card:hover h3{transform:translateX(6px)}
+.s-card h3 em{font-style:italic;color:var(--saffron-deep);font-variation-settings:"opsz" 96,"SOFT" 100}
+.s-card p{color:var(--ink-soft);font-size:.95rem;line-height:1.65;max-width:48ch}
+.s-icon{
+  width:48px;height:48px;border-radius:50%;border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--saffron-deep);
+  transition:background .4s var(--t),transform .5s var(--t);
+}
+.s-card:hover .s-icon{background:var(--saffron);color:var(--cream);transform:rotate(-12deg)}
+.s-icon svg{width:22px;height:22px}
+.s-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:1rem}
+.s-tags span{
+  font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  padding:.35rem .7rem;border:1px solid var(--line);border-radius:999px;color:var(--ink-soft);
+}
+
+/* ============ STATS / WHY ============ */
+.why{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.why::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(800px 500px at 90% 10%,rgba(226,90,44,.18),transparent 60%),
+    radial-gradient(700px 500px at 0% 100%,rgba(200,152,61,.12),transparent 60%);
+  pointer-events:none;
+}
+.why h2{color:var(--cream)}
+.why .eyebrow{color:var(--saffron)}
+.why .section-head .num{color:var(--saffron);border-color:rgba(255,255,255,.12)}
+.why .lead{color:rgba(251,246,234,.72)}
+
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);margin-top:4rem;border:1px solid rgba(255,255,255,.08)}
+.why-card{background:var(--ink);padding:clamp(1.5rem,2.5vw,2.5rem);position:relative}
+.why-card .big{
+  font-family:var(--serif);font-size:clamp(3rem,6vw,5.5rem);line-height:1;color:var(--cream);
+  font-variation-settings:"opsz" 144,"SOFT" 60;letter-spacing:-.04em;
+}
+.why-card .big .unit{color:var(--saffron);font-style:italic;font-size:.55em;font-variation-settings:"opsz" 96,"SOFT" 100;margin-left:.1em}
+.why-card .lab{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(251,246,234,.6);margin-top:1rem;font-weight:600}
+.why-card p{font-size:.92rem;color:rgba(251,246,234,.72);margin-top:.7rem;line-height:1.6}
+@media(max-width:880px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.why-grid{grid-template-columns:1fr}}
+
+/* ============ PROCESS ============ */
+.process-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+@media(max-width:880px){.process-grid{grid-template-columns:1fr}}
+
+.process-aside h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:1.2rem;font-variation-settings:"opsz" 144,"SOFT" 50}
+.process-aside h3 em{font-style:italic;color:var(--saffron-deep);font-variation-settings:"opsz" 144,"SOFT" 100}
+.process-aside p{color:var(--ink-soft);margin-bottom:1.2rem;line-height:1.7}
+.process-aside .ornament{margin-top:2rem;width:120px;opacity:.6}
+
+.timeline{position:relative;border-left:1px solid var(--line);padding-left:clamp(1.5rem,3vw,2.5rem)}
+.timeline-item{position:relative;padding:1.6rem 0 2.2rem;border-bottom:1px dashed var(--line)}
+.timeline-item:last-child{border-bottom:none}
+.timeline-item::before{
+  content:"";position:absolute;left:calc(-1 * clamp(1.5rem,3vw,2.5rem) - 7px);top:2rem;
+  width:13px;height:13px;border-radius:50%;background:var(--parchment);border:1.5px solid var(--saffron);
+  transition:background .35s var(--t),transform .35s var(--t);
+}
+.timeline-item:hover::before{background:var(--saffron);transform:scale(1.25)}
+.timeline-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.6rem;flex-wrap:wrap}
+.timeline-head h4{font-family:var(--serif);font-size:clamp(1.2rem,1.8vw,1.55rem);font-variation-settings:"opsz" 96,"SOFT" 50}
+.timeline-head h4 em{font-style:italic;color:var(--saffron-deep);font-variation-settings:"opsz" 96,"SOFT" 100}
+.timeline-head .step{font-family:var(--serif);font-style:italic;color:var(--saffron);font-size:.95rem}
+.timeline-item p{color:var(--ink-soft);font-size:.95rem;line-height:1.65;max-width:60ch}
+
+/* ============ WORK / CASE STUDIES ============ */
+.work{background:var(--cream);position:relative;border-block:1px solid var(--line)}
+.work-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(1.5rem,3vw,2rem)}
+.case{
+  position:relative;overflow:hidden;border-radius:6px;
+  background:var(--parchment-2);min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;
+  padding:clamp(1.5rem,2.5vw,2.2rem);color:var(--cream);isolation:isolate;
+  transition:transform .5s var(--t);
+  cursor:pointer;
+}
+.case:hover{transform:translateY(-6px)}
+.case::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.55) 75%,rgba(0,0,0,.78))
+}
+.case-bg{position:absolute;inset:0;z-index:-2;transition:transform .8s var(--t)}
+.case:hover .case-bg{transform:scale(1.06)}
+
+.case-1{grid-column:span 7}
+.case-2{grid-column:span 5}
+.case-3{grid-column:span 5}
+.case-4{grid-column:span 7}
+@media(max-width:880px){.case-1,.case-2,.case-3,.case-4{grid-column:span 12;min-height:320px}}
+
+.case-1 .case-bg{background:linear-gradient(135deg,#1a3a52,#2a5a78 60%,#3d7a98)}
+.case-2 .case-bg{background:linear-gradient(160deg,#52281a,#7a3a25 50%,#b8401a)}
+.case-3 .case-bg{background:linear-gradient(150deg,#3a2818,#5b6b4a 65%,#8a9a6a)}
+.case-4 .case-bg{background:linear-gradient(130deg,#2a1a3a,#52283a 50%,#8a4a5a)}
+.case-bg::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .14 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")
+}
+.case-bg svg{position:absolute;right:8%;top:12%;width:55%;opacity:.22}
+
+.case-tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem;color:var(--saffron-soft)}
+.case-tag::before{content:"";width:18px;height:1px;background:currentColor}
+.case h3{color:var(--cream);font-size:clamp(1.4rem,2.4vw,2rem);margin-bottom:1rem}
+.case h3 em{font-style:italic;color:var(--saffron-soft);font-variation-settings:"opsz" 96,"SOFT" 100}
+.case-meta{display:flex;gap:2rem;flex-wrap:wrap;padding-top:1rem;border-top:1px solid rgba(255,255,255,.18)}
+.case-meta .m{display:flex;flex-direction:column;gap:.15rem}
+.case-meta .m .v{font-family:var(--serif);font-size:1.4rem;color:var(--cream);font-variation-settings:"opsz" 96,"SOFT" 60}
+.case-meta .m .v em{color:var(--saffron-soft);font-style:italic}
+.case-meta .m .l{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(251,246,234,.7);font-weight:600}
+
+/* ============ TESTIMONIALS ============ */
+.testimonials .section-head{margin-bottom:3rem}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+@media(max-width:880px){.t-grid{grid-template-columns:1fr}}
+.t-card{
+  border:1px solid var(--line);border-radius:6px;padding:clamp(1.75rem,2.5vw,2.2rem);
+  background:var(--cream);display:flex;flex-direction:column;gap:1.5rem;position:relative;
+  transition:transform .5s var(--t),border-color .35s var(--t);
+}
+.t-card:hover{transform:translateY(-4px);border-color:var(--saffron)}
+.t-card .quote-mark{
+  font-family:var(--serif);font-style:italic;font-size:4.5rem;line-height:.5;color:var(--saffron);
+  font-variation-settings:"opsz" 144,"SOFT" 100;
+}
+.t-card blockquote{
+  font-family:var(--serif);font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.5;color:var(--ink);
+  font-variation-settings:"opsz" 96,"SOFT" 50;font-weight:300;
+}
+.t-card blockquote em{font-style:italic;color:var(--saffron-deep);font-variation-settings:"opsz" 96,"SOFT" 100}
+.t-author{display:flex;align-items:center;gap:.85rem;margin-top:auto;padding-top:1.25rem;border-top:1px solid var(--line)}
+.t-avatar{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--serif);font-style:italic;color:var(--cream);font-size:1.1rem;flex-shrink:0;
+}
+.t-avatar.a1{background:linear-gradient(135deg,#52281a,var(--saffron))}
+.t-avatar.a2{background:linear-gradient(135deg,#1a3a52,#3d7a98)}
+.t-avatar.a3{background:linear-gradient(135deg,#3a2818,var(--sage))}
+.t-name{font-weight:600;font-size:.92rem;color:var(--ink)}
+.t-role{font-size:.75rem;color:var(--muted);letter-spacing:.05em;margin-top:.1rem}
+
+/* ============ PRICING ============ */
+.pricing{background:var(--cream);border-block:1px solid var(--line)}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+@media(max-width:880px){.p-grid{grid-template-columns:1fr}}
+.p-card{
+  border:1px solid var(--line);border-radius:8px;padding:clamp(1.75rem,2.5vw,2.4rem);
+  background:var(--parchment);display:flex;flex-direction:column;gap:1.25rem;position:relative;
+  transition:transform .4s var(--t),border-color .35s var(--t);
+}
+.p-card:hover{transform:translateY(-4px);border-color:var(--ink-soft)}
+.p-card.featured{
+  background:var(--ink);color:var(--cream);border-color:var(--ink);
+  transform:translateY(-12px);
+  box-shadow:0 30px 60px -30px rgba(26,20,16,.4);
+}
+.p-card.featured:hover{transform:translateY(-16px)}
+@media(max-width:880px){.p-card.featured{transform:translateY(0)}.p-card.featured:hover{transform:translateY(-4px)}}
+.p-badge{
+  position:absolute;top:1.5rem;right:1.5rem;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;
+  font-weight:700;padding:.4rem .7rem;background:var(--saffron);color:var(--cream);border-radius:999px;
+}
+.p-name{font-family:var(--serif);font-style:italic;font-size:1.4rem;color:inherit;font-variation-settings:"opsz" 96,"SOFT" 100}
+.p-card.featured .p-name{color:var(--saffron-soft)}
+.p-price{display:flex;align-items:baseline;gap:.5rem;font-family:var(--serif);font-variation-settings:"opsz" 144}
+.p-price .num{font-size:clamp(2.6rem,5vw,3.6rem);line-height:1;color:inherit;letter-spacing:-.03em}
+.p-price .per{font-size:.85rem;color:var(--muted);font-family:var(--sans);letter-spacing:.05em}
+.p-card.featured .p-price .per{color:rgba(251,246,234,.6)}
+.p-desc{font-size:.92rem;color:var(--ink-soft);line-height:1.6}
+.p-card.featured .p-desc{color:rgba(251,246,234,.75)}
+.p-list{display:flex;flex-direction:column;gap:.75rem;margin:.5rem 0;padding-top:1.25rem;border-top:1px solid var(--line)}
+.p-card.featured .p-list{border-color:rgba(255,255,255,.15)}
+.p-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:var(--ink-soft)}
+.p-card.featured .p-list li{color:rgba(251,246,234,.85)}
+.p-list li svg{width:16px;height:16px;color:var(--saffron-deep);flex-shrink:0;margin-top:.2rem}
+.p-card.featured .p-list li svg{color:var(--saffron)}
+.p-cta{margin-top:auto;padding-top:1rem}
+.p-cta .btn{width:100%;justify-content:center}
+
+/* ============ FAQ ============ */
+.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+@media(max-width:880px){.faq-grid{grid-template-columns:1fr}}
+.faq-aside h3{margin-bottom:1.2rem;font-variation-settings:"opsz" 144,"SOFT" 50}
+.faq-aside h3 em{font-style:italic;color:var(--saffron-deep);font-variation-settings:"opsz" 144,"SOFT" 100}
+.faq-aside p{color:var(--ink-soft);line-height:1.7;margin-bottom:1.5rem}
+.faq-aside .btn{margin-top:1rem}
+
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.5rem 0;text-align:left;font-family:var(--serif);font-size:clamp(1.1rem,1.6vw,1.4rem);
+  color:var(--ink);font-variation-settings:"opsz" 96,"SOFT" 50;transition:color .3s var(--t);
+}
+.faq-q:hover{color:var(--saffron-deep)}
+.faq-q .plus{
+  width:32px;height:32px;border-radius:50%;border:1px solid var(--line);position:relative;flex-shrink:0;
+  transition:background .35s var(--t),border-color .35s var(--t);
+}
+.faq-q .plus::before,.faq-q .plus::after{
+  content:"";position:absolute;left:50%;top:50%;background:var(--ink);transition:transform .4s var(--t),background .35s var(--t)
+}
+.faq-q .plus::before{width:11px;height:1.5px;transform:translate(-50%,-50%)}
+.faq-q .plus::after{width:1.5px;height:11px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-q .plus{background:var(--saffron);border-color:var(--saffron)}
+.faq-item.open .faq-q .plus::before,.faq-item.open .faq-q .plus::after{background:var(--cream)}
+.faq-item.open .faq-q .plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .5s var(--t);
+}
+.faq-a-inner{padding:0 0 1.5rem;color:var(--ink-soft);line-height:1.7;max-width:62ch;font-size:.98rem}
+
+/* ============ CONTACT ============ */
+.contact{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.contact::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 500px at 80% 20%,rgba(226,90,44,.18),transparent 60%);
+  pointer-events:none;
+}
+.contact h2{color:var(--cream)}
+.contact .eyebrow{color:var(--saffron)}
+.contact .section-head .num{color:var(--saffron);border-color:rgba(255,255,255,.12)}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,5vw,5rem);align-items:start;margin-top:3rem}
+@media(max-width:880px){.contact-grid{grid-template-columns:1fr}}
+
+.contact-aside h3{color:var(--cream);font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:1.5rem}
+.contact-aside h3 em{font-style:italic;color:var(--saffron);font-variation-settings:"opsz" 144,"SOFT" 100}
+.contact-aside p{color:rgba(251,246,234,.72);line-height:1.7;margin-bottom:2rem}
+.c-info{display:flex;flex-direction:column;gap:1.25rem;border-top:1px solid rgba(255,255,255,.12);padding-top:2rem}
+.c-info .row{display:flex;align-items:flex-start;gap:1rem}
+.c-info .icon{
+  width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.18);
+  display:grid;place-items:center;color:var(--saffron);flex-shrink:0;
+}
+.c-info .icon svg{width:16px;height:16px}
+.c-info .label{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(251,246,234,.55);font-weight:600}
+.c-info .val{font-family:var(--serif);font-size:1.15rem;color:var(--cream);margin-top:.15rem;font-variation-settings:"opsz" 96,"SOFT" 50}
+.c-info a:hover .val{color:var(--saffron-soft)}
+
+.form{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;background:rgba(251,246,234,.04);padding:clamp(1.75rem,3vw,2.5rem);border:1px solid rgba(255,255,255,.1);border-radius:8px}
+.form .full{grid-column:span 2}
+@media(max-width:560px){.form{grid-template-columns:1fr}.form .full{grid-column:span 1}}
+.field label{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(251,246,234,.6);font-weight:600;margin-bottom:.55rem}
+.field input,.field textarea,.field select{
+  width:100%;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.18);
+  color:var(--cream);font-family:var(--sans);font-size:1rem;padding:.6rem 0;outline:none;
+  transition:border-color .3s var(--t);
+}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--saffron)}
+.field textarea{resize:vertical;min-height:110px}
+.field select{appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F5C9B4' stroke-width='2'><polyline points='6 9 12 15 18 9'/></svg>");background-repeat:no-repeat;background-position:right .5rem center;background-size:14px;padding-right:1.5rem}
+.field select option{background:var(--ink);color:var(--cream)}
+.form .submit{grid-column:span 2;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-top:.5rem}
+.form .submit small{font-size:.78rem;color:rgba(251,246,234,.5)}
+.form .submit .btn{background:var(--saffron);color:var(--cream);border-color:var(--saffron)}
+.form .submit .btn:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+@media(max-width:560px){.form .submit{grid-column:span 1}}
+
+.form-status{
+  grid-column:span 2;font-size:.92rem;color:var(--saffron-soft);
+  display:none;padding:.85rem 1rem;border:1px dashed var(--saffron);border-radius:6px;
+}
+.form-status.show{display:block;animation:fadeIn .4s var(--t)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+/* ============ FOOTER ============ */
+footer.foot{background:var(--ink-2);color:var(--cream);padding:5rem 0 2rem;position:relative;border-top:1px solid var(--ink)}
+.foot-grid{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:clamp(2rem,4vw,4rem)}
+@media(max-width:780px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.foot-grid{grid-template-columns:1fr}}
+
+.foot-brand{display:flex;flex-direction:column;gap:1.2rem;max-width:34ch}
+.foot-brand .brand-text{color:var(--cream)}
+.foot-brand .brand-text small{color:rgba(251,246,234,.5)}
+.foot-brand p{color:rgba(251,246,234,.65);line-height:1.65;font-size:.95rem}
+.foot-social{display:flex;gap:.6rem;margin-top:.4rem}
+.foot-social a{
+  width:38px;height:38px;border:1px solid rgba(255,255,255,.18);border-radius:50%;
+  display:grid;place-items:center;color:var(--cream);transition:all .3s var(--t);
+}
+.foot-social a:hover{background:var(--saffron);border-color:var(--saffron);transform:translateY(-2px)}
+.foot-social svg{width:15px;height:15px}
+
+.foot-col h5{
+  font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--saffron);
+  margin-bottom:1.2rem;font-weight:700;
+}
+.foot-col ul{display:flex;flex-direction:column;gap:.85rem}
+.foot-col a{font-size:.93rem;color:rgba(251,246,234,.78);transition:color .25s var(--t),padding-left .3s var(--t);display:inline-flex;align-items:center;gap:.4rem}
+.foot-col a:hover{color:var(--saffron);padding-left:.4rem}
+
+.foot-bottom{
+  margin-top:4rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:rgba(251,246,234,.5);
+}
+.foot-bottom .om{color:var(--saffron);font-family:var(--serif);font-style:italic;font-size:1rem}
+
+/* ============ SCROLL REVEAL ============ */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--t),transform .9s var(--t)}
+.reveal.in{opacity:1;transform:translateY(0)}
+.reveal-stagger > *{opacity:0;transform:translateY(40px);transition:opacity .8s var(--t),transform .8s var(--t)}
+.reveal-stagger.in > *{opacity:1;transform:translateY(0)}
+.reveal-stagger.in > *:nth-child(1){transition-delay:.05s}
+.reveal-stagger.in > *:nth-child(2){transition-delay:.15s}
+.reveal-stagger.in > *:nth-child(3){transition-delay:.25s}
+.reveal-stagger.in > *:nth-child(4){transition-delay:.35s}
+.reveal-stagger.in > *:nth-child(5){transition-delay:.45s}
+.reveal-stagger.in > *:nth-child(6){transition-delay:.55s}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  .hero h1 .word{opacity:1;transform:none}
+  .reveal,.reveal-stagger>*{opacity:1;transform:none}
+}
+
+/* selection */
+::selection{background:var(--saffron);color:var(--cream)}
+</style>
+</head>
+<body>
+
+<!-- ===== TOP MARQUEE ===== -->
+<div class="topbar" aria-hidden="true">
+  <div class="topbar-track">
+    <span>Now accepting Q3 engagements</span>
+    <span>5 years of digital craft · Est. 2021</span>
+    <span>Strategy · Search · Social · Story</span>
+    <span>Based in Vallabh Vidhyanagar, Gujarat</span>
+    <span>Now accepting Q3 engagements</span>
+    <span>5 years of digital craft · Est. 2021</span>
+    <span>Strategy · Search · Social · Story</span>
+    <span>Based in Vallabh Vidhyanagar, Gujarat</span>
+  </div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="Shree Ram Digital Marketing Agency home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+          <rect width="48" height="48" rx="9" fill="#0E2A52"/>
+          <text x="24" y="17" text-anchor="middle" font-family="Caveat, cursive" font-size="13" font-weight="700" font-style="italic" fill="#E25A2C">Shree</text>
+          <text x="24" y="33" text-anchor="middle" font-family="Manrope, sans-serif" font-size="12" font-weight="900" fill="#FBF6EA" letter-spacing="1.4">RAM</text>
+          <path d="M11 36 Q 24 41 37 36" stroke="#E25A2C" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          <text x="24" y="44.5" text-anchor="middle" font-family="Manrope, sans-serif" font-size="5.5" font-weight="700" fill="#FBF6EA" letter-spacing="1.6">DMA</text>
+        </svg>
+      </span>
+      <span class="brand-text">
+        Shree Ram
+        <small>Digital Marketing Agency · Est. 2021</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <a href="#contact" class="nav-cta">
+      Start a project
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+    </a>
+
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <a href="#about">About<span>01</span></a>
+  <a href="#services">Services<span>02</span></a>
+  <a href="#process">Process<span>03</span></a>
+  <a href="#work">Work<span>04</span></a>
+  <a href="#pricing">Pricing<span>05</span></a>
+  <a href="#faq">FAQ<span>06</span></a>
+  <a href="#contact" class="nav-cta">Start a project
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+  </a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <!-- decorative ornament -->
+  <svg class="hero-ornament" viewBox="0 0 400 400" aria-hidden="true">
+    <defs>
+      <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#E25A2C" stop-opacity=".25"/>
+        <stop offset="60%" stop-color="#E25A2C" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle cx="200" cy="200" r="180" fill="url(#g1)"/>
+    <g fill="none" stroke="#B8401A" stroke-width=".8" opacity=".55">
+      <circle cx="200" cy="200" r="170"/>
+      <circle cx="200" cy="200" r="140"/>
+      <circle cx="200" cy="200" r="110"/>
+      <circle cx="200" cy="200" r="80" stroke-dasharray="3 4"/>
+      <circle cx="200" cy="200" r="50"/>
+    </g>
+    <g stroke="#B8401A" stroke-width=".7" opacity=".6">
+      <line x1="200" y1="20" x2="200" y2="380"/>
+      <line x1="20" y1="200" x2="380" y2="200"/>
+      <line x1="73" y1="73" x2="327" y2="327"/>
+      <line x1="327" y1="73" x2="73" y2="327"/>
+    </g>
+    <g fill="#E25A2C" opacity=".7">
+      <circle cx="200" cy="30" r="3"/>
+      <circle cx="200" cy="370" r="3"/>
+      <circle cx="30" cy="200" r="3"/>
+      <circle cx="370" cy="200" r="3"/>
+    </g>
+    <g transform="translate(200 200)" fill="none" stroke="#B8401A" stroke-width=".5" opacity=".4">
+      <g id="petal"><path d="M0 0 Q 25 -40 0 -90 Q -25 -40 0 0Z"/></g>
+      <use href="#petal"/>
+      <use href="#petal" transform="rotate(45)"/>
+      <use href="#petal" transform="rotate(90)"/>
+      <use href="#petal" transform="rotate(135)"/>
+      <use href="#petal" transform="rotate(180)"/>
+      <use href="#petal" transform="rotate(225)"/>
+      <use href="#petal" transform="rotate(270)"/>
+      <use href="#petal" transform="rotate(315)"/>
+    </g>
+  </svg>
+
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-main">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          <span>A digital marketing agency · Vallabh Vidhyanagar, Gujarat</span>
+        </div>
+
+        <h1>
+          <span class="word">We</span>
+          <span class="word">build</span>
+          <span class="word">brands</span>
+          <span class="word">that</span>
+          <span class="word accent italic">resonate</span>
+          <span class="word">&amp; revenue that follows.</span>
+        </h1>
+      </div>
+
+      <div class="hero-meta">
+        <p class="lead">
+          Shree Ram is a boutique agency for founders who are tired of agencies that
+          chase vanity metrics. We craft strategy, story, and systems — then ship them
+          across every screen your customer touches.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            Start a project
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <a href="#work" class="btn btn-ghost">See the work</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-strip">
+      <div class="stat"><span class="n">120<span style="color:var(--saffron)">+</span></span><span class="l">Brands shipped</span></div>
+      <div class="stat"><span class="n">4.2<span style="color:var(--saffron)">×</span></span><span class="l">Avg. ROAS</span></div>
+      <div class="stat"><span class="n">5<span style="color:var(--saffron)"> yrs</span></span><span class="l">In the craft</span></div>
+      <div class="stat"><span class="n">14</span><span class="l">Industries served</span></div>
+    </div>
+
+    <div class="scroll-cue"><span class="line"></span><span>Scroll</span></div>
+  </div>
+</section>
+
+<!-- ===== KEYWORD MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Strategy</span><span>Search</span><span>Social</span><span>Story</span><span>Systems</span><span>Search</span>
+    <span>Strategy</span><span>Social</span><span>Story</span><span>Systems</span><span>Search</span><span>Brand</span>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">01</span>
+      <div class="head-body">
+        <span class="eyebrow">About the Agency</span>
+        <h2>An agency built like <span class="italic" style="color:var(--saffron-deep)">a workshop</span>, not a factory.</h2>
+      </div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <span class="v-num">01</span>
+        <svg class="v-mandala" viewBox="0 0 200 200" aria-hidden="true">
+          <g fill="none" stroke="#FBF6EA" stroke-width=".7">
+            <circle cx="100" cy="100" r="90"/>
+            <circle cx="100" cy="100" r="70"/>
+            <circle cx="100" cy="100" r="50"/>
+            <circle cx="100" cy="100" r="30"/>
+            <g transform="translate(100 100)">
+              <path d="M0 -90 L0 90 M-90 0 L90 0 M-64 -64 L64 64 M64 -64 L-64 64"/>
+            </g>
+          </g>
+        </svg>
+        <p class="v-quote">
+          We treat every brand like a sacred trust — small enough to know your customers by name,
+          ambitious enough to outpace the agencies twenty times our size.
+        </p>
+      </div>
+
+      <div class="about-body reveal">
+        <p class="lead">
+          Founded in 2021 from a small agency in Vallabh Vidhyanagar, Shree Ram pairs the
+          <span class="italic">discipline of legacy advertising</span> with the velocity
+          of modern digital — for founders who refuse to choose between the two.
+        </p>
+        <p>
+          We're a deliberately small team — strategists, designers, performance marketers,
+          and writers — who collaborate end-to-end on every engagement. There are no junior
+          handoffs, no offshore content mills, and no dashboards built to hide the work.
+          <strong>You hire us, you get us.</strong>
+        </p>
+        <p>
+          What makes us different isn't a methodology. It's that we've shipped over a hundred
+          brands across SaaS, D2C, real estate, hospitality, and fintech — and we still treat
+          every project like our reputation depends on it. Because it does.
+        </p>
+
+        <div class="signature">
+          <div>
+            <div class="sig-name italic">Hiren Mahant</div>
+            <div class="sig-role">Founder &amp; Creative Director</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">02</span>
+      <div class="head-body">
+        <span class="eyebrow">Services · Six disciplines</span>
+        <h2>What we do, <span class="italic" style="color:var(--saffron-deep)">end-to-end.</span></h2>
+      </div>
+    </div>
+
+    <div class="services-grid reveal-stagger">
+      <!-- 1 -->
+      <div class="s-card span-4">
+        <div class="s-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><path d="M11 7v8M7 11h8"/></svg>
+        </div>
+        <span class="s-num">i</span>
+        <h3>Search Engine <em>Optimization</em></h3>
+        <p>Technical audits, content architecture, link earning, and local SEO that ranks for the queries that actually convert — not just the ones that look good in a report.</p>
+        <div class="s-tags"><span>Technical SEO</span><span>Content</span><span>Local</span></div>
+      </div>
+
+      <!-- 2 -->
+      <div class="s-card span-4">
+        <div class="s-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M5 12l4-4M5 12l4 4M19 6v12"/></svg>
+        </div>
+        <span class="s-num">ii</span>
+        <h3>Social Media <em>Marketing</em></h3>
+        <p>Editorial calendars, community building, and creator collaborations across Instagram, LinkedIn, and YouTube — built around your brand voice, not the algorithm's mood.</p>
+        <div class="s-tags"><span>Strategy</span><span>Content</span><span>Community</span></div>
+      </div>
+
+      <!-- 3 -->
+      <div class="s-card span-4">
+        <div class="s-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+        </div>
+        <span class="s-num">iii</span>
+        <h3>Pay-Per-Click <em>Advertising</em></h3>
+        <p>Google, Meta, and LinkedIn campaigns — engineered around incremental revenue, not last-click attribution theatre.</p>
+        <div class="s-tags"><span>Google</span><span>Meta</span><span>LinkedIn</span></div>
+      </div>
+
+      <!-- 4 -->
+      <div class="s-card span-4">
+        <div class="s-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12h8M8 15h5"/></svg>
+        </div>
+        <span class="s-num">iv</span>
+        <h3>Content <em>Marketing</em></h3>
+        <p>Long-form, short-form, video, and email — written by people who can think, not template machines that scrape and shuffle.</p>
+        <div class="s-tags"><span>Editorial</span><span>Video</span><span>Email</span></div>
+      </div>
+
+      <!-- 5 -->
+      <div class="s-card span-4">
+        <div class="s-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 18h18M9 21h6"/></svg>
+        </div>
+        <span class="s-num">v</span>
+        <h3>Web <em>Design &amp; Build</em></h3>
+        <p>Conversion-led websites in WordPress, Webflow, or custom code — fast, accessible, and a joy to maintain after launch.</p>
+        <div class="s-tags"><span>WordPress</span><span>Webflow</span><span>Custom</span></div>
+      </div>
+
+      <!-- 6 -->
+      <div class="s-card span-4">
+        <div class="s-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
+        </div>
+        <span class="s-num">vi</span>
+        <h3>Brand &amp; <em>Identity Systems</em></h3>
+        <p>Naming, logos, voice, and full design systems — the brand foundation that can carry a company from launch to category leader.</p>
+        <div class="s-tags"><span>Identity</span><span>Voice</span><span>Systems</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY / STATS ===== -->
+<section class="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">03</span>
+      <div class="head-body">
+        <span class="eyebrow">Why founders choose us</span>
+        <h2>Numbers that <span class="italic" style="color:var(--saffron)">earned themselves.</span></h2>
+        <p class="lead" style="margin-top:1.2rem">No inflated dashboards, no creative awards we paid to enter. Just the work that's compounded for our clients over the last five years.</p>
+      </div>
+    </div>
+
+    <div class="why-grid reveal-stagger">
+      <div class="why-card">
+        <div class="big">4.2<span class="unit">×</span></div>
+        <div class="lab">Average ROAS</div>
+        <p>Across 60+ active paid media accounts in the last 12 months, blended.</p>
+      </div>
+      <div class="why-card">
+        <div class="big">320<span class="unit">%</span></div>
+        <div class="lab">Organic traffic lift</div>
+        <p>Median 12-month growth for clients on a full SEO retainer.</p>
+      </div>
+      <div class="why-card">
+        <div class="big">94<span class="unit">%</span></div>
+        <div class="lab">Client retention</div>
+        <p>Year-on-year. Most agencies don't publish this number — we do.</p>
+      </div>
+      <div class="why-card">
+        <div class="big">120<span class="unit">+</span></div>
+        <div class="lab">Brands shipped</div>
+        <p>From early-stage SaaS to listed D2C brands, in 14 categories.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">04</span>
+      <div class="head-body">
+        <span class="eyebrow">How we work</span>
+        <h2>Four chapters, <span class="italic" style="color:var(--saffron-deep)">one engagement.</span></h2>
+      </div>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-aside reveal">
+        <h3>Built around <em>clarity</em>, not deliverable lists.</h3>
+        <p>Every engagement is structured around four chapters that move from understanding to building to measuring. You'll always know which chapter we're in, what we're producing, and why it matters.</p>
+        <p>Most projects run 12 weeks to outcome. Retainers continue from chapter four indefinitely.</p>
+        <svg class="ornament" viewBox="0 0 200 30" aria-hidden="true">
+          <g stroke="#52443A" stroke-width="1" fill="none">
+            <line x1="0" y1="15" x2="80" y2="15"/>
+            <line x1="120" y1="15" x2="200" y2="15"/>
+            <circle cx="100" cy="15" r="6"/>
+            <circle cx="100" cy="15" r="2" fill="#E25A2C" stroke="none"/>
+            <circle cx="85" cy="15" r="1.5" fill="#52443A" stroke="none"/>
+            <circle cx="115" cy="15" r="1.5" fill="#52443A" stroke="none"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="timeline reveal-stagger">
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <h4>Listen <em>&amp; learn</em></h4>
+            <span class="step">Chapter I · Weeks 1–2</span>
+          </div>
+          <p>Stakeholder interviews, customer research, competitive teardowns, and a brutally honest audit of what's working and what isn't. We come out of this chapter with a single-page strategy document everyone agrees on.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <h4>Design <em>the system</em></h4>
+            <span class="step">Chapter II · Weeks 3–6</span>
+          </div>
+          <p>Brand voice, visual identity, content architecture, channel strategy, and the measurement framework — designed together because they have to ship together.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <h4>Ship <em>&amp; launch</em></h4>
+            <span class="step">Chapter III · Weeks 7–11</span>
+          </div>
+          <p>The website goes live, campaigns turn on, content starts publishing, and analytics flow into a single dashboard you actually use. We embed with your team for the launch.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <h4>Compound <em>&amp; scale</em></h4>
+            <span class="step">Chapter IV · Ongoing</span>
+          </div>
+          <p>Monthly performance reviews, quarterly strategy resets, annual brand health checks. The boring rituals that quietly compound into market leadership.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WORK / CASE STUDIES ===== -->
+<section class="work" id="work">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">05</span>
+      <div class="head-body">
+        <span class="eyebrow">Selected work</span>
+        <h2>Brands we've helped <span class="italic" style="color:var(--saffron-deep)">build &amp; scale.</span></h2>
+      </div>
+    </div>
+
+    <div class="work-grid reveal-stagger">
+      <article class="case case-1">
+        <div class="case-bg">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="none" stroke="#FBF6EA" stroke-width="1">
+              <circle cx="100" cy="100" r="80"/>
+              <circle cx="100" cy="100" r="60"/>
+              <path d="M40 100 Q 100 40 160 100 T 280 100" stroke-dasharray="4 4"/>
+              <path d="M30 130 L170 130 M30 90 L170 90"/>
+            </g>
+          </svg>
+        </div>
+        <span class="case-tag">Fintech · SaaS</span>
+        <h3>Veridian — from <em>seed to Series A</em> in eleven months.</h3>
+        <div class="case-meta">
+          <div class="m"><span class="v">+412<em>%</em></span><span class="l">Demo requests</span></div>
+          <div class="m"><span class="v">3.8<em>×</em></span><span class="l">Pipeline ROAS</span></div>
+          <div class="m"><span class="v">$14<em>M</em></span><span class="l">Series A raised</span></div>
+        </div>
+      </article>
+
+      <article class="case case-2">
+        <div class="case-bg">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="none" stroke="#FBF6EA" stroke-width="1">
+              <rect x="40" y="40" width="120" height="120" rx="4"/>
+              <rect x="55" y="55" width="90" height="90" rx="2" stroke-dasharray="3 3"/>
+              <line x1="40" y1="100" x2="160" y2="100"/>
+              <line x1="100" y1="40" x2="100" y2="160"/>
+            </g>
+          </svg>
+        </div>
+        <span class="case-tag">D2C · Beauty</span>
+        <h3>Ratri — a <em>nightcare ritual</em>, reimagined.</h3>
+        <div class="case-meta">
+          <div class="m"><span class="v">5.1<em>×</em></span><span class="l">Meta ROAS</span></div>
+          <div class="m"><span class="v">62<em>k</em></span><span class="l">Subscribers</span></div>
+        </div>
+      </article>
+
+      <article class="case case-3">
+        <div class="case-bg">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="none" stroke="#FBF6EA" stroke-width="1">
+              <path d="M30 160 L70 80 L100 130 L140 50 L170 100"/>
+              <path d="M30 170 L170 170"/>
+              <circle cx="70" cy="80" r="4" fill="#FBF6EA"/>
+              <circle cx="140" cy="50" r="4" fill="#FBF6EA"/>
+            </g>
+          </svg>
+        </div>
+        <span class="case-tag">Hospitality</span>
+        <h3>Aranya — a <em>boutique resort</em> finds its voice.</h3>
+        <div class="case-meta">
+          <div class="m"><span class="v">+218<em>%</em></span><span class="l">Direct bookings</span></div>
+          <div class="m"><span class="v">#1</span><span class="l">For 14 keywords</span></div>
+        </div>
+      </article>
+
+      <article class="case case-4">
+        <div class="case-bg">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="none" stroke="#FBF6EA" stroke-width="1">
+              <path d="M30 170 L60 170 L60 110 L100 110 L100 60 L140 60 L140 130 L170 130 L170 170"/>
+              <path d="M30 170 L170 170" stroke-width="1.5"/>
+              <circle cx="100" cy="40" r="6"/>
+            </g>
+          </svg>
+        </div>
+        <span class="case-tag">Real Estate · Premium</span>
+        <h3>Tridev Estates — turning <em>square-footage into story.</em></h3>
+        <div class="case-meta">
+          <div class="m"><span class="v">₹84<em>cr</em></span><span class="l">Inventory sold</span></div>
+          <div class="m"><span class="v">11<em>×</em></span><span class="l">Qualified leads</span></div>
+          <div class="m"><span class="v">9<em>mo</em></span><span class="l">From launch</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">06</span>
+      <div class="head-body">
+        <span class="eyebrow">In their words</span>
+        <h2>What founders <span class="italic" style="color:var(--saffron-deep)">say after</span> we ship.</h2>
+      </div>
+    </div>
+
+    <div class="t-grid reveal-stagger">
+      <article class="t-card">
+        <span class="quote-mark">“</span>
+        <blockquote>Shree Ram is the first agency that made us feel like the work was being done <em>with us</em>, not to us. The strategy clarity alone was worth the engagement — the 4× ROAS was a bonus.</blockquote>
+        <div class="t-author">
+          <span class="t-avatar a1">RV</span>
+          <div>
+            <div class="t-name">Rohan Verma</div>
+            <div class="t-role">Founder, Veridian</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="t-card">
+        <span class="quote-mark">“</span>
+        <blockquote>We interviewed eleven agencies. Shree Ram was the only one that pushed back on our brief — and was <em>right to do so.</em> Twelve months later we're the category leader in our segment.</blockquote>
+        <div class="t-author">
+          <span class="t-avatar a2">PS</span>
+          <div>
+            <div class="t-name">Priya Singh</div>
+            <div class="t-role">CMO, Ratri</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="t-card">
+        <span class="quote-mark">“</span>
+        <blockquote>I've worked with the big networks. The difference here isn't just craft — it's <em>care.</em> Aanya and her team treat our brand like it's their own. That's vanishingly rare.</blockquote>
+        <div class="t-author">
+          <span class="t-avatar a3">AK</span>
+          <div>
+            <div class="t-name">Arjun Khanna</div>
+            <div class="t-role">CEO, Aranya Resorts</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICING ===== -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">07</span>
+      <div class="head-body">
+        <span class="eyebrow">Engagement plans</span>
+        <h2>Three ways <span class="italic" style="color:var(--saffron-deep)">to work together.</span></h2>
+        <p class="lead" style="margin-top:1rem">Transparent pricing for ambitious brands. No hidden retainer minimums, no per-deliverable upsells.</p>
+      </div>
+    </div>
+
+    <div class="p-grid reveal-stagger">
+      <div class="p-card">
+        <span class="p-name">Sprout</span>
+        <div class="p-price"><span class="num">₹65k</span><span class="per">/ month</span></div>
+        <p class="p-desc">For early-stage brands ready to put a real foundation under their marketing.</p>
+        <ul class="p-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> 1 channel — paid or organic</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> 8 content pieces / month</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Monthly performance review</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Slack support, EU + IN hours</li>
+        </ul>
+        <div class="p-cta"><a href="#contact" class="btn btn-ghost">Start with Sprout</a></div>
+      </div>
+
+      <div class="p-card featured">
+        <span class="p-badge">Most chosen</span>
+        <span class="p-name">Banyan</span>
+        <div class="p-price"><span class="num">₹1.85L</span><span class="per">/ month</span></div>
+        <p class="p-desc">For growth-stage brands ready to scale across channels with one partner.</p>
+        <ul class="p-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Up to 4 channels, fully managed</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> 24 content pieces / month</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Weekly performance + biweekly strategy</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Dedicated strategist + creative lead</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Quarterly brand &amp; positioning reset</li>
+        </ul>
+        <div class="p-cta"><a href="#contact" class="btn" style="background:var(--saffron);color:var(--cream);width:100%;justify-content:center">Choose Banyan
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a></div>
+      </div>
+
+      <div class="p-card">
+        <span class="p-name">Sanctum</span>
+        <div class="p-price"><span class="num">From ₹4L</span><span class="per">/ month</span></div>
+        <p class="p-desc">For category leaders who want a senior team embedded as their marketing function.</p>
+        <ul class="p-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> All channels, end-to-end</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Unlimited content within scope</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Embedded with your leadership</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 12 10 17 19 7"/></svg> Custom annual planning &amp; OKRs</li>
+        </ul>
+        <div class="p-cta"><a href="#contact" class="btn btn-ghost">Talk to founder</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">08</span>
+      <div class="head-body">
+        <span class="eyebrow">Frequently asked</span>
+        <h2>Questions, <span class="italic" style="color:var(--saffron-deep)">honestly answered.</span></h2>
+      </div>
+    </div>
+
+    <div class="faq-grid">
+      <aside class="faq-aside reveal">
+        <h3>Don't see your <em>question?</em></h3>
+        <p>We'd rather talk than make you guess. Most founder calls last twenty minutes and end with you knowing exactly what your next ninety days look like.</p>
+        <a href="#contact" class="btn btn-primary">
+          Book a discovery call
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+      </aside>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q">What kinds of brands do you work with? <span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner">We work with founders, not procurement teams. The common thread isn't industry — it's that you've found product-market fit, you have something interesting to say, and you're ready to invest in saying it well. We've shipped across SaaS, D2C, fintech, real estate, hospitality, and B2B services.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How quickly can we start? <span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner">We typically onboard new clients within two to three weeks of contract sign. Discovery starts in week one, the strategy chapter wraps in week three, and you'll see the first work shipping by week four.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you require long contracts? <span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner">Our standard retainer is a six-month initial commitment, then month-to-month after that. We need long enough to do the work properly — and short enough that you're never locked in past the value you're getting.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Will I work with the senior team or get handed off? <span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner">You'll work with the senior team — every engagement. We're deliberately small (twelve people) and we don't take on more clients than we can serve at that level. If we ever can't, we'll tell you before you sign.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What's your reporting like? <span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner">A single dashboard you actually open, weekly written updates that take five minutes to read, and a monthly review call where we talk about what's working and what isn't. No vanity metric theatre.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you guarantee results? <span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><div class="faq-a-inner">Anyone who guarantees marketing results is either lying or about to. What we guarantee is the quality of the work, the seniority of the team on your account, and the honesty of the conversation. The results are a function of all three.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="num">09</span>
+      <div class="head-body">
+        <span class="eyebrow">Start a project</span>
+        <h2>Let's build something <span class="italic" style="color:var(--saffron)">worth remembering.</span></h2>
+      </div>
+    </div>
+
+    <div class="contact-grid">
+      <aside class="contact-aside reveal">
+        <h3>Tell us about <em>the work.</em></h3>
+        <p>The more you can share about your business, your goals, and your timeline, the more useful our first conversation will be. We respond within one business day — usually faster.</p>
+
+        <div class="c-info">
+          <a href="mailto:hkmahant42@gmail.com" class="row">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <div>
+              <div class="label">Email</div>
+              <div class="val">hkmahant42@gmail.com</div>
+            </div>
+          </a>
+          <a href="tel:+919904985638" class="row">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></span>
+            <div>
+              <div class="label">Phone</div>
+              <div class="val">+91 99049 85638</div>
+            </div>
+          </a>
+          <div class="row">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <div class="label">Agency</div>
+              <div class="val">47, Mahavir Complex,<br/>Mota Bazar, Vallabh Vidhyanagar,<br/>Gujarat</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <form class="form reveal" id="contact-form" novalidate>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="f-company">Company</label>
+          <input id="f-company" name="company" type="text" autocomplete="organization" />
+        </div>
+        <div class="field">
+          <label for="f-budget">Monthly budget</label>
+          <select id="f-budget" name="budget">
+            <option>Under ₹1L</option>
+            <option>₹1L – ₹3L</option>
+            <option>₹3L – ₹6L</option>
+            <option>₹6L+</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="f-services">What do you need help with?</label>
+          <input id="f-services" name="services" type="text" placeholder="e.g. SEO, paid media, brand identity…" />
+        </div>
+        <div class="field full">
+          <label for="f-msg">Tell us about the work</label>
+          <textarea id="f-msg" name="message" rows="4" required></textarea>
+        </div>
+
+        <div class="form-status" id="form-status">Thank you — your note's on its way. We'll be in touch within one business day.</div>
+
+        <div class="submit">
+          <small>We respond within 1 business day · No spam, ever.</small>
+          <button type="submit" class="btn">
+            Send the brief
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <rect width="48" height="48" rx="9" fill="#1554A8"/>
+              <text x="24" y="17" text-anchor="middle" font-family="Caveat, cursive" font-size="13" font-weight="700" font-style="italic" fill="#E25A2C">Shree</text>
+              <text x="24" y="33" text-anchor="middle" font-family="Manrope, sans-serif" font-size="12" font-weight="900" fill="#FBF6EA" letter-spacing="1.4">RAM</text>
+              <path d="M11 36 Q 24 41 37 36" stroke="#E25A2C" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+              <text x="24" y="44.5" text-anchor="middle" font-family="Manrope, sans-serif" font-size="5.5" font-weight="700" fill="#FBF6EA" letter-spacing="1.6">DMA</text>
+            </svg>
+          </span>
+          <span class="brand-text">
+            Shree Ram
+            <small>Digital Marketing Agency · Est. 2021</small>
+          </span>
+        </a>
+        <p>A boutique digital marketing Agency for founders who'd rather build a brand worth talking about than chase a metric worth dashboarding.</p>
+        <div class="foot-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21l-6.519 7.45L22.5 22h-6.84l-5.36-6.99L4 22H1.244l7.011-8.012L1.5 2h6.99l4.85 6.41L18.244 2zm-2.4 18.5h1.872L7.32 3.4H5.314L15.844 20.5z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10 9 15 12 10 15" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Behance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h6a3 3 0 010 6H3zM3 12h7a3 3 0 010 6H3zM14 8h6M14 14a3 3 0 013-3 4 4 0 010 8 3 3 0 01-3-3z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#work">Selected work</a></li>
+          <li><a href="#">Journal</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">SEO</a></li>
+          <li><a href="#services">Social media</a></li>
+          <li><a href="#services">Paid media</a></li>
+          <li><a href="#services">Content</a></li>
+          <li><a href="#services">Web design</a></li>
+          <li><a href="#services">Brand identity</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:hkmahant42@gmail.com">hkmahant42@gmail.com</a></li>
+          <li><a href="tel:+919904985638">+91 99049 85638</a></li>
+          <li><a href="#contact">Start a project</a></li>
+          <li>Vallabh Vidhyanagar, Gujarat</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Shree Ram Digital Marketing Agency · All rights reserved.</span>
+      <span class="om">॥ श्री राम ॥</span>
+      <span><a href="#">Privacy</a> · <a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ====== Year ====== */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ====== Sticky nav shadow ====== */
+const nav = document.getElementById('nav');
+const onScroll = () => {
+  if(window.scrollY > 12) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+};
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+/* ====== Mobile menu ====== */
+const burger = document.getElementById('burger');
+const mobile = document.getElementById('mobile-menu');
+const toggleMenu = (open) => {
+  const isOpen = open ?? !burger.classList.contains('open');
+  burger.classList.toggle('open', isOpen);
+  mobile.classList.toggle('open', isOpen);
+  burger.setAttribute('aria-expanded', isOpen);
+  mobile.setAttribute('aria-hidden', !isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+};
+burger.addEventListener('click', () => toggleMenu());
+mobile.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+
+/* ====== Scroll reveal ====== */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, {threshold: 0.12, rootMargin: '0px 0px -50px 0px'});
+document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => io.observe(el));
+
+/* ====== FAQ accordion ====== */
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  const a = item.querySelector('.faq-a');
+  q.addEventListener('click', () => {
+    const isOpen = item.classList.toggle('open');
+    if(isOpen){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    } else {
+      a.style.maxHeight = 0;
+    }
+    // close siblings
+    document.querySelectorAll('.faq-item').forEach(other => {
+      if(other !== item && other.classList.contains('open')){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = 0;
+      }
+    });
+  });
+});
+
+/* ====== Contact form ====== */
+const form = document.getElementById('contact-form');
+const status = document.getElementById('form-status');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = form.name.value.trim();
+  const email = form.email.value.trim();
+  const msg = form.message.value.trim();
+  if(!name || !email || !msg){
+    status.textContent = 'Please fill in your name, email, and a short note about the work.';
+    status.classList.add('show');
+    status.style.color = '#F5C9B4';
+    return;
+  }
+  // simulate send
+  status.textContent = 'Thank you, ' + name.split(' ')[0] + ' — your note is on its way. We\'ll reply within one business day.';
+  status.classList.add('show');
+  form.reset();
+  setTimeout(() => status.classList.remove('show'), 8000);
+});
+
+/* ====== Smooth focus on anchor click for keyboard users ====== */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href').slice(1);
+    const t = document.getElementById(id);
+    if(t){
+      e.preventDefault();
+      t.scrollIntoView({behavior: 'smooth', block: 'start'});
+      history.replaceState(null,'','#'+id);
+    }
+  });
+});
+</script>
+
+</body>
+</html>
